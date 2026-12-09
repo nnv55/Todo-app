@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Список дел: добавление, редактирование, отметка выполнения и удаление задач с синхронизацией через API." />
+  <title>Список дел</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Список дел</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-label="Задачи" aria-busy="false" id="app">
+      <div class="card-head">
+        <h2 class="sr-only">Задачи</h2>
+        <span id="sync" class="sync" role="status"></span>
+      </div>
+
+      <div id="status" class="status" role="status" hidden></div>
+
+      <form id="add-form" novalidate>
+        <label for="new-title" class="sr-only">Новая задача</label>
+        <div class="add-row">
+          <input id="new-title" type="text" placeholder="Что нужно сделать?" autocomplete="off" maxlength="200" />
+          <button type="submit" class="btn btn-primary">Добавить</button>
+        </div>
+        <p id="add-error" class="field-error" role="alert" hidden></p>
+      </form>
+
+      <div class="filters" role="group" aria-label="Фильтр задач">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" class="filter" data-filter="active" aria-pressed="false">Активные</button>
+        <button type="button" class="filter" data-filter="done" aria-pressed="false">Выполненные</button>
+      </div>
+
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty" hidden></p>
+
+      <div class="foot-row">
+        <span id="left" class="muted"></span>
+        <button type="button" id="btn-clear" class="link">Очистить выполненные</button>
+      </div>
+      <div class="foot-row">
+        <button type="button" id="btn-import" class="link">Загрузить примеры с сервера</button>
+      </div>
+    </section>
+
+    <details class="card api-log">
+      <summary>Журнал запросов к API</summary>
+      <ul id="log-list" class="log-list"></ul>
+      <p id="log-empty" class="muted">Пока запросов нет. Добавьте, измените или удалите задачу.</p>
+      <p class="muted note">DummyJSON — учебный сервер: он отвечает на запросы, но не сохраняет изменения. Постоянное хранение задач обеспечивает localStorage браузера.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Учебный проект · Колледж Алатоо · группа CSC-25</p>
+      <p>Данные: <a href="https://dummyjson.com/docs/todos" target="_blank" rel="noopener">DummyJSON</a> (задачи), <a href="https://mymemory.translated.net/doc/spec.php" target="_blank" rel="noopener">MyMemory</a> (перевод примеров)</p>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
