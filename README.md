@@ -1,5 +1,5 @@
 # Todo-app
-# FIGMA: https://www.figma.com/design/AoKXRU7yauN2U1o6cE7Ukj/Untitled?node-id=0-1&t=CISRdtg7NOcEKFMv-1
+# FIGMA: [https://www.figma.com/design/AoKXRU7yauN2U1o6cE7Ukj/Untitled?node-id=0-1&t=CISRdtg7NOcEKFMv-1](https://www.figma.com/design/gZdxRcj7L2bm8fmDjNiZZW/Untitled?node-id=1-1006&t=WhfMWbSVuxy0aDaL-1)
 # To-Do List App with API Integration
 
 Веб-приложение «Список дел»: задачи можно добавлять, редактировать, отмечать выполненными, удалять и фильтровать. Каждое действие отправляется на сервер через API, а сами задачи сохраняются в браузере. Проект написан на чистых HTML, CSS и JavaScript, без фреймворков и сборщиков.
