@@ -1,4 +1,5 @@
 # Todo-app
+# Презентация: [Скачать презентацию](https://github.com/nnv55/Todo-app/releases/latest/download/pre.pdf)
 # FIGMA: [https://www.figma.com/design/AoKXRU7yauN2U1o6cE7Ukj/Untitled?node-id=0-1&t=CISRdtg7NOcEKFMv-1](https://www.figma.com/design/gZdxRcj7L2bm8fmDjNiZZW/Untitled?node-id=1-1006&t=WhfMWbSVuxy0aDaL-1)
 # To-Do List App with API Integration
 
